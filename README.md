@@ -1,8 +1,6 @@
 # Base_Posting_Extension_Privacy_Policy
 Privacy policy and support info for the BasePost / Base Posting Extension (Chrome + Edge).
 
-# Privacy Policy — BasePost (Base Posting Extension)
-
 **Effective date:** December 18, 2025  
 **Extension name:** BasePost (Base Posting Extension)  
 **Publisher:** Frank Bruno  
